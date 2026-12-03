@@ -1,0 +1,11 @@
+analyzer:
+  exclude:
+    - build/**
+  errors:
+    # Flutter 3.50 对 material.dart 发出弃用提示，但当前 SDK 没有可用的替代包。
+    deprecated_member_use: ignore
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: false
