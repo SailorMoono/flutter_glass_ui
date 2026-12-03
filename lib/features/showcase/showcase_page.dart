@@ -260,14 +260,18 @@ class _ComponentsView extends StatelessWidget {
         const SizedBox(height: GlassSpacing.lg),
         const _ChatBubbleDemo(),
         const SizedBox(height: GlassSpacing.xxl),
-        const SectionHeader(title: '按钮', count: 1),
+        const SectionHeader(title: '按钮', count: 2),
         const SizedBox(height: GlassSpacing.lg),
-        GlassSheetScope(
-          child: GlassActionButton(
-            label: '收藏',
-            icon: Icons.star_border,
-            onTap: () {},
-          ),
+        GlassElevatedButton(
+          label: '自带高光按钮',
+          icon: Icons.auto_awesome,
+          onTap: () {},
+        ),
+        const SizedBox(height: GlassSpacing.md),
+        GlassActionButton(
+          label: '普通按钮',
+          icon: Icons.star_border,
+          onTap: () {},
         ),
         const SizedBox(height: GlassSpacing.xxl),
         const SectionHeader(title: '图标按钮', count: 1),

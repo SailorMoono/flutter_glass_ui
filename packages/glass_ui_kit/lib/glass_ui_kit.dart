@@ -6,6 +6,7 @@ export 'src/components/glass_avatar.dart';
 export 'src/components/glass_backdrop.dart';
 export 'src/components/glass_card.dart';
 export 'src/components/glass_action_button.dart';
+export 'src/components/glass_elevated_button.dart';
 export 'src/components/glass_close_button.dart';
 export 'src/components/glass_value_slider.dart';
 export 'src/components/glass_progress_bar.dart';

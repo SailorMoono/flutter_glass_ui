@@ -103,6 +103,7 @@
 | `GlassAvatar` | `label`、`color`、`radius` | 文字头像，只取首字，不依赖联系人模型 |
 | `GlassBackdrop` | `colors`、`showBlobs` | 渐变背景与三处光斑，作为玻璃控件衬底 |
 | `GlassActionButton` | `label`、`icon`、`onTap`、`width`、`height`、`settings`、`enabled` | 图标 + 文字的玻璃按钮，与最初联系人详情 demo 使用同一套 GlassButton 配置，默认撑满父宽度 |
+| `GlassElevatedButton` | `label`、`icon`、`onTap`、`settings`、`quality`、`width`、`height` | 自带高光和阴影的独立按钮，内部已封装 GlassSheetScope 的完整玻璃环境，任意页面直接用即有详情弹窗级高光、无黑条、两侧无深色边 |
 | `GlassCloseButton` | `onTap`、`size`、`icon`、`iconSize`、`settings`、`isolated`、`quality` | 36×36 圆形关闭按钮；默认不传 settings、自带独立分层，保留边缘高光 |
 | `GlassValueSlider` | `value`、`onChanged`、`min`、`max`、`divisions`、`activeColor`、`inactiveColor`、`settings`、`isolated`、`quality` | 玻璃滑块，默认主题色轨道；命名为 ValueSlider 以避开依赖库同名组件 |
 | `GlassProgressBar` | `value`、`height`、`color`、`backgroundColor`、`settings`、`isolated`、`quality` | 线性玻璃进度条；value 为 null 时显示不确定进度 |
